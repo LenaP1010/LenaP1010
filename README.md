@@ -5,14 +5,15 @@
   <strong><font size="5">Hi there :hibiscus:</strong>
 </p>
 
-I'm Elena, a Systems Analyst and Data Scientist in Machine Learning.
+My name is Elena, and I am a Data Analyst. 
 
-I worked at Yandex and Naumen (tracked system architecture). 
-I have advanced proficiency in SQL (window functions, nested queries, joins) and Python (pandas, numpy, seaborn, matplotlib). I've worked with PostgreSQL, Oracle, and Greenplum databases.
+I currently work at Sber, and previously worked at Yandex and Naumen. 
 
-Currently, I am completing my Master's degree in Applied Informatics (part-time studies) aiming for high academic honors.  
+I turn data into clear insights and actionable recommendations, lead projects from initial idea to production release, integrate AI into business processes, and develop AI agents and tools. I am proficient in SQL (window functions, subqueries, joins) and Python (pandas, numpy, seaborn, matplotlib), and I work with PostgreSQL, Oracle, and Greenplum databases.
 
-I continuously develop myself, enjoy public speaking (conferences), enhance my skills in machine learning, and in my free time create personal projects (apps/games). I published an article on Habr (have my own account), take courses, and write scientific papers (published in RINC journals). This allows me to stay up-to-date with modern technologies and apply knowledge in practice to solve complex analytical tasks.
+I graduated with honors with a Master’s degree in Applied Informatics and Mathematics, and I also hold a Master’s degree in Civil Law. 
+
+I am passionate about large-scale, high-impact products and have worked on industry-leading services. In my free time, I follow scientific breakthroughs, develop games in Unity, and build my own AI products and machine learning projects.
 
 ### :hammer_and_wrench: Languages and Tools :
 
